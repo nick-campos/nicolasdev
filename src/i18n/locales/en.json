@@ -9,17 +9,17 @@
   "about": {
     "title1": "Who's behind",
     "title2": "the code?",
-    "paragraph1": "I am a front-end developer focused on React, TypeScript, and JavaScript.",
-    "paragraph2": "I enjoy building web interfaces that are clear, functional, and well-structured.",
-    "paragraph3Start": "I work primarily on component-based application architecture, consuming REST APIs, and",
-    "paragraph3Highlight": "developing responsive interfaces",
-    "paragraph3End": "always aiming to write organized, maintainable code.",
-    "paragraph4": "In my projects, I explore concepts such as authentication, state management, and real-time data integration. I am also familiar with back-end development using Node.js, particularly in creating and consuming APIs.",
+    "paragraph1": "I am an Analysis and Systems Development student enthusiast in software development and building web applications.",
+    "paragraph2": "I have knowledge of JavaScript, TypeScript, React, HTML, and CSS, while continuing to develop my skills in Java, SQL, and back-end development.",
+    "paragraph3Start": "In my projects, I work with component-based architecture, REST API integration, databases, authentication, and state management.",
+    "paragraph3Highlight": "I aim to build functional solutions with clean, organized, and maintainable code.",
+    "paragraph4": "I am constantly learning and exploring different technologies while seeking my first professional opportunity in software development.",
     "myProjects": "My projects"
   },
   "projects": {
-    "description1": "Task manager for everyday professional use.",
-    "description2": "My personal portfolio.",
+    "description1": "Bot that sends job openings based on custom filters",
+    "description2": "Task manager for everyday professional use.",
+    "description3": "My personal portfolio.",
     "github": "GitHub"
   },
   "contact": {

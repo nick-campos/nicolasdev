@@ -53,7 +53,7 @@ export default function About({ isDark }: AboutProps) {
 
         <p className='text-[12px] md:text-base leading-snug md:leading-relaxed' style={{ color: isDark ? '#ffffff' : '#2C2C2C'}}>
             {t('about.paragraph3Start')}{' '}
-            <span style={{ color: '#F5A623'}}>{t('about.paragraph3Highlight')}</span>, {t('about.paragraph3End')}
+            <span style={{ color: '#F5A623'}}>{t('about.paragraph3Highlight')}</span>
         </p>
 
         <p className='text-[12px] md:text-base leading-snug md:leading-relaxed' style={{ color: isDark ? '#ffffff' : '#2C2C2C'}}>

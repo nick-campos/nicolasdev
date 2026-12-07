@@ -1,16 +1,25 @@
-// Importa os ícones usados: setas de navegação e link externo para o GitHub
+//Importa os ícones usados: setas de navegação e link externo para o GitHub
 import { ChevronLeft, ChevronRight, ArrowUpRight } from 'lucide-react'
+import project from '../assets/project.png'
 import preview from '../assets/preview.png'
 import portifolio from '../assets/portifolio.png'
 import { motion, AnimatePresence } from 'framer-motion'
 import { useTranslation } from 'react-i18next'
 import { useState } from 'react'
 
-// Array com os dados de cada projeto
+//Array com os dados de cada projeto
 const projects = [
   {
-    title: 'To Do Task',
+    title: 'Vagas Bot - Em Andamento',
     description: 'projects.description1',
+    stack: 'Java, Spring Boot, Maven, PostgreSQL + JPA/Hibernate, Docker e Docker Compose, Jsoup e Telegram Bot API',
+    imagem: project,
+    github: 'https://github.com/nick-campos/vagas-bot',
+  },
+
+  {
+    title: 'To Do Task',
+    description: 'projects.description2',
     stack: 'React, TypeScript, Tailwind CSS, API e Supabase',
     imagem: preview,
     github: 'https://github.com/nick-campos/task-manager',
@@ -18,7 +27,7 @@ const projects = [
 
   {
     title: 'Portifólio Pessoal',
-    description: 'projects.description2',
+    description: 'projects.description3',
     stack: 'React, TypeScript, Tailwind CSS, Framer Motion, React Router DOM, react-i18next, EmailJS e Lucide React',
     imagem: portifolio,
     github: 'https://github.com/nick-campos/nicolasdev',
@@ -42,7 +51,7 @@ export default function Projects() {
       style={{ color: '#E48F00' }}
       whileTap={{ scale: 0.55}}
       onClick={() => {
-          setDirection(1)
+          setDirection(-1)
           setCurrentIndex(prev => Math.max(prev -1, 0))
       }}
     > 
@@ -50,13 +59,28 @@ export default function Projects() {
       </motion.button>
 
       {/* max-w-[260px]: card bem mais compacto no mobile, md:max-w-[380px] mantém o tamanho original */}
-      <AnimatePresence mode='wait'>
-      <motion.div
-        key={currentIndex}
-        initial={{ opacity: 0, x: direction === 1 ? 50 : -50 }}
-        animate={{opacity: 1, x: 0 }}
-        exit={{opacity: 0, x: direction === 1 ? - 50 : 50 }}
-        transition={{ duration: 0.3}}
+      <AnimatePresence mode="wait" custom={direction}>
+        <motion.div
+          key={currentIndex}
+          custom={direction}
+          variants={{
+            enter: (direction) => ({
+              opacity: 0,
+              x: direction * 50
+            }),
+            center: {
+              opacity: 1,
+              x: 0
+            },
+            exit: (direction) => ({
+              opacity: 0,
+              x: direction * -50
+            })
+          }}
+        initial="enter"
+        animate="center"
+        exit="exit"
+        transition={{ duration: 0.3 }}
 
         className='rounded-2xl overflow-hidden shadow-lg w-full max-w-[260px] md:max-w-[380px]'
         style={{ background: '#FFFFFF'}}
@@ -102,7 +126,7 @@ export default function Projects() {
         style={{ color: '#E48F00' }}
         whileTap={{ scale: 0.55}}
         onClick={() => {
-          setDirection(-1)
+          setDirection(1)
           setCurrentIndex(prev => Math.min(prev + 1, projects.length - 1))
       }}
       >

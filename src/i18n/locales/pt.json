@@ -1,8 +1,8 @@
 {
     "home": {
         "greeting": "Olá. Eu sou o Nicolas Campos",
-        "roleBefore": "Desenvolvedor",
-        "roleHighlight": "Frontend",
+        "roleBefore": "Desenvolvedor de Software",
+        "roleHighlight": "em Formação",
         "roleAfter": "",
         "explore": "Explorar"
     },
@@ -10,18 +10,18 @@
     "about": {
         "title1": "Quem está por",
         "title2": "trás do código",
-        "paragraph1": "Sou desenvolvedor Front-End focado em React, TypeScript e JavaScript.",
-        "paragraph2": "Gosto de construir interfaces web que sejam claras, funcionais e bem estruturadas.",
-        "paragraph3Start": "Trabalho principalmente com componentização de aplicações, consumo de APIs REST e",
-        "paragraph3Highlight": "desenvolvimento de interfaces responsivas",
-        "paragraph3End": "sempre buscando escrever código organizado e fácil de evoluir.",
-        "paragraph4": "Nos meus projetos, exploro conceitos como autenticação, gerenciamento de estado e integração com dados em tempo real. Também tenho familiaridade com desenvolvimento backend com Node.js, principalmente na criação e consumo de APIs.",
+        "paragraph1": "Sou estudante de Análise e Desenvolvimento de Sistemas, entusiasta em desenvolvimento de software e na construção de aplicações web.",
+        "paragraph2": "Tenho conhecimentos em JavaScript, TypeScript, React, HTML e CSS, além de estar aprofundando meus estudos em Java, SQL e desenvolvimento backend.",
+        "paragraph3Start": "Nos meus projetos, trabalho com componentização, consumo de APIs REST, integração com bancos de dados, autenticação e gerenciamento de estado.",
+        "paragraph3Highlight": "Busco desenvolver soluções funcionais, sempre buscando escrever código organizado e fácil de evoluir.",
+        "paragraph4": "Estou em constante aprendizado, explorando diferentes tecnologias e buscando minha primeira oportunidade profissional na área de desenvolvimento de software.",
         "myProjects": "Meus projetos"
     },
 
     "projects": {
-        "description1": "Gerenciador de tarefas para o dia a dia profisional",
-        "description2": "Meu portifólio pessoal",
+        "description1": "Bot que envia vagas seguindo filtros personalizados",
+        "description2": "Gerenciador de tarefas para o dia a dia profisional",
+        "description3": "Meu portifólio pessoal",
         "github": "GitHub"
     },
   
